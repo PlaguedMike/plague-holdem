@@ -1,0 +1,15 @@
+body {
+    background-color: #1a1a1a; /* Dark, morbid background */
+    color: #c0c0c0; /* Gray text for an old feel */
+    font-family: 'Times New Roman', serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+#game-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    border: 5px solid #6b523e; /* Themed border */
+    padding: 20px;
+}
